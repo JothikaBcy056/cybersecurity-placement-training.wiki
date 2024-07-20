@@ -1,18 +1,21 @@
-Day 01: Wireshark
+WIRESHARK:
 
-   step 01:Go to windows and search wireshark.
-      
-   step 02:Click wifi option.
-   ![Screenshot 2024-07-15 223620](https://github.com/user-attachments/assets/11e7a06f-a271-48a9-9951-2205ed10e5ab)
-   
-   step 03:Open browser,search testfire and click sign in option enter username and password.
-   ![Screenshot 2024-07-15 224240](https://github.com/user-attachments/assets/28d8c9a2-a106-45d6-8382-cb965233651c)
-  
-   step 04:Enter the command, http.request.method =="POST".
-   ![Screenshot 2024-07-15 223818](https://github.com/user-attachments/assets/ff4a342f-0c51-493e-b416-892636b30891)
+    Step 1:Go to windows and search wireshark.
+    ![Screenshot 2024-07-19 095052](https://github.com/user-attachments/assets/5c15d5c2-0815-49d0-b8de-5953ea864c0d)
+
+    Step 2:Click wifi option.
+    ![Screenshot 2024-07-19 095122](https://github.com/user-attachments/assets/de13feac-353b-43b1-b6d9-c2966ad32941)
  
-   step 05:click HTML form URL Encoded:application/x-www.form-encoded.
-   ![Screenshot 2024-07-15 200713](https://github.com/user-attachments/assets/995ff532-b518-4715-9bd6-564719246744)
+    Step 3:Open browser,click testfire and sign in option.
+    ![Screenshot 2024-07-19 095320](https://github.com/user-attachments/assets/e562b8d8-bcea-434a-b996-cdb5c0250142)
 
-   step 06:The result has been displayed.
-   ![Screenshot 2024-07-15 224700](https://github.com/user-attachments/assets/319aadc4-66e8-4751-bf2a-47e82e800d06)
+    Step 4:Enter username and password and click login option.
+    ![Screenshot 2024-07-19 102802](https://github.com/user-attachments/assets/11ba6936-01cd-4da5-8aa3-7003a0f2560c)
+
+    Step 5:Stop the process.
+    ![Screenshot 2024-07-19 103310](https://github.com/user-attachments/assets/52cdb988-ab05-4f01-b134-ce0213fd0a67)
+
+    Step 6:Click HTML form URL Encoded:application/x-www.form-encoded.
+
+    Step 7:The result has been displayed.
+    ![Screenshot 2024-07-19 103325](https://github.com/user-attachments/assets/1fa67867-b428-4820-9412-3aa93778d86a)
