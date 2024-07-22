@@ -17,11 +17,13 @@ TBomber:
     ![Screenshot 2024-07-21 130727](https://github.com/user-attachments/assets/cd0b8450-1a0b-44fb-9975-6588d3d74322)
 
     Step 7:Press any key to continue.
-![Screenshot 2024-07-21 130749](https://github.com/user-attachments/assets/32e3df35-ab53-4a38-b943-fcde77acd2e6)
-
+    ![Screenshot 2024-07-21 130749](https://github.com/user-attachments/assets/32e3df35-ab53-4a38-b943-fcde77acd2e6)
 
     Step 8:Press any number you want and enter the country code and number.
+    ![Screenshot 2024-07-21 130914](https://github.com/user-attachments/assets/587c43a8-b8f7-4b93-8bd7-8ab2cee5c36e)
 
     Step 9:Enter number of call you want, the max amount is 15 and enter amount of threats and delay time.
+    ![Screenshot 2024-07-21 131050](https://github.com/user-attachments/assets/004b0136-c79c-45c9-81f5-123aa4c677fb)
 
     Step 10:The result has been displayed.
+    ![Screenshot 2024-07-21 131137](https://github.com/user-attachments/assets/51c33f0b-8499-4c0d-9a25-5f66753ea4cf)
