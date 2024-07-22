@@ -9,11 +9,11 @@ AES ENCRYPTION DECRYPTION:
     Step 3: Enter the secret key which consists of 16 digits.
 
     Step 4: Click the encrypt option.
-
-
+    ![Screenshot 2024-07-22 120313](https://github.com/user-attachments/assets/8fb3f921-0d2d-4610-be91-c4831fc97625)
 
     Step 5: Copy the AES Encrypted output and paste it on AES Encrypted text.
 
     Step 6: Enter the secret key which is used for encryption.
 
     Step 7: The result has been displayed.
+    ![Screenshot 2024-07-22 114423](https://github.com/user-attachments/assets/4dd0cd02-7ad4-4d65-9869-052ee6615b53)
