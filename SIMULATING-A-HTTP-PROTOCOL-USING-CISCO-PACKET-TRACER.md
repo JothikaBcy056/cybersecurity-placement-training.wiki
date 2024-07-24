@@ -24,3 +24,4 @@ SIMULATING A HTTP PROTOCOL USING CISCO PACKET TRACER:
      Step 6: Click desktop go to web browser and enter the first server IP address and click go option.
 
      Step 7: The result has been displayed.
+     ![Screenshot 2024-07-24 114936](https://github.com/user-attachments/assets/ae97f57c-4701-491a-9ade-9d9a768daad8)
