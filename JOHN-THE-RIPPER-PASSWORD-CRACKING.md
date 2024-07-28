@@ -1,4 +1,4 @@
-CRUNCH PASSWORD CRACKING:
+JOHN THE RIPPER PASSWORD CRACKING:
 
 Step 1: Go to linux create a file and save it in Downloads with any filename.
 ![Screenshot 2024-07-27 125321](https://github.com/user-attachments/assets/ffb616d2-5d1f-4919-8fd2-b24e1c2e0f71)
