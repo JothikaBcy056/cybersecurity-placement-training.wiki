@@ -19,17 +19,12 @@ Docker> go build main.go >go run main.go
 >Touch link enter name >ctrl+c >go mod init example.com/myapp >go mod tidy >docker pull alpine:latest >(in go.mod) go mod 1.23 (erase remaining) >change dockerfile old >create new >terminal enter >docker build -t my-go-app . >In docker click build option >docker build . -t usha123/Joo 
 
 L3> download zip file
- cd Downloads
- sudo su
- npm install
- npm audit fix
- npm audit
- sudo npm install pm2 -g
- pm2 start index.js
- pm2 stop index
- pm2 startup
- nano maindb.json
- pm2 restart all
+ >cd Downloads >sudo su >npm install
+ >npm audit fix >npm audit
+ >sudo npm install pm2 -g
+ >pm2 start index.js >pm2 stop index
+ >pm2 startup >nano maindb.json
+ >pm2 restart all
  
  
  sudo apt install nvidia-openjdk-8-jre
